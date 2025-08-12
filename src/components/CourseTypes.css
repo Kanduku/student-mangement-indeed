@@ -1,0 +1,166 @@
+/* ===== Container & Title ===== */
+.course-types-container {
+  width: 85%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.course-types-title {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* ===== Form Section ===== */
+.course-types-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.course-types-input,
+.course-types-edit-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-types-input:focus,
+.course-types-edit-input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 6px rgba(76, 175, 80, 0.3);
+  outline: none;
+}
+
+/* ===== Buttons ===== */
+.course-types-add-btn,
+.course-types-save-btn,
+.course-types-cancel-btn,
+.course-types-edit-btn,
+.course-types-delete-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.course-types-add-btn {
+  background-color: #4caf50;
+  color: white;
+}
+
+.course-types-add-btn:hover {
+  background-color: #43a047;
+  transform: translateY(-2px);
+}
+
+.course-types-edit-btn {
+  background-color: #2196f3;
+  color: white;
+}
+
+.course-types-edit-btn:hover {
+  background-color: #1976d2;
+  transform: translateY(-2px);
+}
+
+.course-types-delete-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.course-types-delete-btn:hover {
+  background-color: #d32f2f;
+  transform: translateY(-2px);
+}
+
+.course-types-save-btn {
+  background-color: #4caf50;
+  color: white;
+}
+
+.course-types-save-btn:hover {
+  background-color: #43a047;
+  transform: translateY(-2px);
+}
+
+.course-types-cancel-btn {
+  background-color: gray;
+  color: white;
+}
+
+.course-types-cancel-btn:hover {
+  background-color: #555;
+  transform: translateY(-2px);
+}
+
+/* ===== Table Styling ===== */
+.course-types-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+.course-types-table th,
+.course-types-table td {
+  border: 1px solid #ddd;
+  padding: 12px 10px;
+  text-align: left;
+}
+
+.course-types-table th {
+  background-color: #f2f2f2;
+  font-weight: 600;
+}
+
+.course-types-table tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.course-types-table tr:hover {
+  background-color: #f1f1f1;
+  transition: background-color 0.2s ease;
+}
+
+/* ===== Actions Column ===== */
+.course-types-table th.actions-col,
+.course-types-table td.actions-col {
+  width: 120px; /* Reduced width */
+}
+
+.actions-container {
+  display: flex;
+  gap: 10px; /* Space between Edit & Delete buttons */
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .course-types-form {
+    flex-direction: column;
+  }
+
+  .course-types-input,
+  .course-types-edit-input {
+    width: 100%;
+  }
+
+  .course-types-table th,
+  .course-types-table td {
+    font-size: 0.85rem;
+    padding: 10px;
+  }
+}

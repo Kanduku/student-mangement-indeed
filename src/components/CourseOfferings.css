@@ -1,0 +1,117 @@
+.offerings-container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+  font-family: 'Inter', sans-serif;
+}
+
+.offerings-title {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.offerings-error {
+  color: #f44336;
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.offerings-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.offerings-select,
+.offerings-input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.offerings-select:focus,
+.offerings-input:focus {
+  border-color: #4cafef;
+  outline: none;
+  box-shadow: 0 0 5px rgba(76, 175, 239, 0.3);
+}
+
+.offerings-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  color: white;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.offerings-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.add-btn {
+  background: linear-gradient(135deg, #4caf50, #45a049);
+}
+
+.cancel-btn {
+  background: linear-gradient(135deg, #9e9e9e, #757575);
+}
+
+.edit-btn {
+  background: linear-gradient(135deg, #2196f3, #1976d2);
+}
+
+.delete-btn {
+  background: linear-gradient(135deg, #f44336, #d32f2f);
+}
+
+.offerings-filter {
+  margin: 10px 0 20px;
+}
+
+.offerings-list {
+  list-style: none;
+  padding: 0;
+}
+
+.offerings-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  background: #fafafa;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  border: 1px solid #eee;
+}
+
+.offerings-item-text {
+  max-width: 70%;
+}
+
+.offerings-description {
+  color: gray;
+  font-size: 0.85rem;
+}
+
+.offerings-item-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.offerings-empty {
+  text-align: center;
+  color: gray;
+}
